@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projeto C.A</title>
+<meta name="description" content="Projeto C.A, o evento de som automotivo da CA Produções. Sonorização 100% automotiva. Garanta seu ingresso pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projeto C.A">
+<meta property="og:description" content="Sonorização 100% automotiva. Garanta seu ingresso pelo WhatsApp.">
+<meta property="og:url" content="https://jp84230298-cmyk.github.io/PROJETOC.A/">
+<meta property="og:image" content="https://jp84230298-cmyk.github.io/PROJETOC.A/img/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="96x96" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:BarlowC;src:url(fonts/barlowc-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#060304;--bg2:#0e0608;--ink:#f5efe9;--mute:#c2b6ae;--red:#e3142b;--gold:#e7b04a;--gold2:#ffe7a3;--line:rgba(231,176,74,.24)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}p{margin:0 0 14px;max-width:62ch}a{color:var(--gold2)}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}.band{padding-block:clamp(52px,7vw,96px)}
+.chrome{position:relative;display:inline-block;margin:0 0 20px;font:400 clamp(34px,5.2vw,52px)/1.08 Anton,Impact,"Arial Narrow",sans-serif;letter-spacing:.01em;transform:skewX(-9deg);isolation:isolate}
+.chrome span{position:relative;z-index:2;background:linear-gradient(180deg,#fff 0%,#ececec 38%,#8e8e8e 52%,#e4e4e4 68%,#a9a9a9 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chrome::before,.chrome::after{content:attr(data-text);position:absolute;inset:0;pointer-events:none}
+.chrome::before{z-index:1;background:linear-gradient(180deg,#ffe9a8,#d79b2e 46%,#fff1b8 56%,#b0711a);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:.09em transparent}
+.chrome::after{z-index:0;color:#1c0604;-webkit-text-stroke:.17em #1c0604;text-shadow:.02em .04em 0 #3d0d08,.04em .08em 0 #2a0805,.06em .12em .18em rgba(0,0,0,.85)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:10px;font:700 19px/1 BarlowC,"Arial Narrow",sans-serif;color:#fff;text-decoration:none;background:linear-gradient(180deg,#ff2d45,#c10d22 55%,#8f0918);box-shadow:inset 0 0 0 1.5px var(--gold),0 8px 26px rgba(227,20,43,.38);transform:skewX(-9deg)}
+.btn>span{display:inline-flex;align-items:center;gap:10px;transform:skewX(9deg)}.btn:hover{background:linear-gradient(180deg,#ff4a5f,#d81228 55%,#a10b1c)}
+.btn.ghost{background:rgba(0,0,0,.4);color:var(--gold2)}.btn.ghost:hover{background:rgba(231,176,74,.14)}
+a:focus-visible{outline:3px solid var(--gold2);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:rgba(6,3,4,.92);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:clamp(10px,2vw,22px);min-height:68px}
+.top .logo img{height:56px;width:auto}
+.top nav{display:flex;margin-left:auto}
+.top nav a{font:700 18px/1 BarlowC,sans-serif;color:var(--mute);text-decoration:none;padding:14px 12px}
+.top nav a:hover{color:var(--ink)}
+.top .ig{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:10px;color:var(--gold2);box-shadow:inset 0 0 0 1.5px var(--line)}
+.top .btn{min-height:44px;padding:10px 18px;font-size:17px;flex:none}
+.top .s{display:none}
+@media(max-width:860px){.top nav{display:none}.top .ig{margin-left:auto}}
+@media(max-width:480px){.top .l{display:none}.top .s{display:inline}}
+</style>
+<header class="top">
+<div class="wrap">
+<a class="logo" href="#inicio"><img src="img/projeto-ca-header.webp" width="140" height="120" alt="Projeto C.A"></a>
+<nav aria-label="Seções do site"><a href="#evento">O evento</a><a href="#carros">Carros</a><a href="#ingressos">Ingressos</a><a href="#patrocinio">Patrocínio</a></nav>
+<a class="ig" href="https://www.instagram.com/ca_producoes.ltda/" target="_blank" rel="noopener" aria-label="Instagram da CA Produções"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+<a class="btn" href="https://wa.me/5564992831348?text=Oi!%20Quero%20comprar%20meu%20ingresso%20pro%20Projeto%20C.A" target="_blank" rel="noopener"><span><span class="l">Comprar ingresso</span><span class="s">Ingressos</span></span></a>
+</div>
+</header>
+
+<style>
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(90% 60% at 50% 0,#4a0812 0,#16040a 48%,var(--bg) 78%)}
+.lights{position:absolute;inset:0;z-index:-3;pointer-events:none}
+.lights i{position:absolute;left:0;top:-6%;width:64%;height:112%;background:conic-gradient(from 112deg at 0 0,transparent 0 5deg,rgba(255,40,70,.45) 10deg,rgba(255,130,150,.6) 12deg,rgba(255,40,70,.45) 14deg,transparent 20deg 26deg,rgba(255,40,70,.3) 31deg,rgba(255,40,70,0) 39deg,transparent);-webkit-mask:radial-gradient(120% 95% at 0 0,#000 22%,transparent 78%);mask:radial-gradient(120% 95% at 0 0,#000 22%,transparent 78%);transform-origin:0 0;animation:swl 8s ease-in-out infinite alternate}
+.lights i+i{left:auto;right:0;background:conic-gradient(from 209deg at 100% 0,rgba(255,40,70,0) 0deg,rgba(255,40,70,.3) 8deg,transparent 13deg 19deg,rgba(255,40,70,.45) 25deg,rgba(255,130,150,.6) 27deg,rgba(255,40,70,.45) 29deg,transparent 34deg,transparent);-webkit-mask:radial-gradient(120% 95% at 100% 0,#000 22%,transparent 78%);mask:radial-gradient(120% 95% at 100% 0,#000 22%,transparent 78%);transform-origin:100% 0;animation-name:swr}
+.lights::before,.lights::after{content:"";position:absolute;top:-34px;width:96px;height:96px;border-radius:50%;background:radial-gradient(#fff 0,#ff7d8d 16%,rgba(255,30,60,.5) 40%,transparent 70%)}
+.lights::before{left:-30px}.lights::after{right:-30px}
+@keyframes swl{from{transform:rotate(-4deg)}to{transform:rotate(3deg)}}
+@keyframes swr{from{transform:rotate(4deg)}to{transform:rotate(-3deg)}}
+.wall{position:absolute;inset:4% 0 28%;z-index:-2;background:url(img/wall.webp) center/clamp(300px,34vw,480px) auto;opacity:.14;-webkit-mask:radial-gradient(58% 62% at 50% 50%,#000 30%,transparent 80%);mask:radial-gradient(58% 62% at 50% 50%,#000 30%,transparent 80%)}
+.hero-in{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:clamp(10px,2vw,28px)}
+.brand{position:relative;margin:0;width:clamp(250px,min(42vw,54vh),520px)}
+.brand::before{content:"";position:absolute;inset:4% -14%;z-index:-1;background:radial-gradient(closest-side,rgba(255,196,84,.4),rgba(255,140,40,.15) 52%,transparent 82%)}
+.tag{font-size:clamp(25px,3.5vw,42px);margin:0 0 12px}
+.lead{color:var(--mute);font-size:clamp(17px,1.6vw,19px);margin:0 auto 22px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.lineup{position:relative;width:100%;aspect-ratio:900/620;margin-top:clamp(8px,3vw,24px);background:url(img/fumaca.webp) center 34%/170% 88% no-repeat,url(img/piso.webp) center bottom/100% 50% no-repeat}
+.car{position:absolute;margin:0;z-index:1}
+.car::before{content:"";position:absolute;left:6%;right:6%;bottom:-6%;height:16%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.85),transparent);z-index:-1}
+.car .rf{position:absolute;left:0;top:100%;width:100%;transform:scaleY(-1);opacity:.45;-webkit-mask:linear-gradient(to top,#000,transparent 42%);mask:linear-gradient(to top,#000,transparent 42%)}
+.c1{left:-4%;top:2%;width:54%}
+.c2{right:-4%;top:9%;width:54%}
+.c3{left:-3%;bottom:15%;width:60%;z-index:2}
+.c4{right:-3%;bottom:13%;width:55%;z-index:2}
+@media(min-width:900px){
+.lineup{aspect-ratio:auto;height:clamp(300px,min(31vw,52vh),470px);margin-top:calc(-1*clamp(100px,min(11vw,19vh),190px));background-size:100% 90%,100% 56%;background-position:center 20%,center bottom}
+.c1{left:1%;top:auto;bottom:42%;width:23%}
+.c2{right:1%;top:auto;bottom:44%;width:24%}
+.c3{left:5%;bottom:10%;width:31%}
+.c4{right:5%;bottom:9%;width:28%}
+}
+</style>
+<section class="hero" id="inicio">
+<div class="lights" aria-hidden="true"><i></i><i></i></div>
+<div class="wall" aria-hidden="true"></div>
+<div class="hero-in wrap">
+<h1 class="brand"><img src="img/projeto-ca.webp" width="900" height="760" alt="Projeto C.A"></h1>
+<p class="chrome tag" data-text="SONORIZAÇÃO 100% AUTOMOTIVA"><span>SONORIZAÇÃO 100% AUTOMOTIVA</span></p>
+<p class="lead">O evento de som automotivo da CA Produções. Garanta seu ingresso pelo WhatsApp.</p>
+<div class="cta"><a class="btn" href="https://wa.me/5564992831348?text=Oi!%20Quero%20comprar%20meu%20ingresso%20pro%20Projeto%20C.A" target="_blank" rel="noopener"><span>Comprar ingresso</span></a><a class="btn ghost" href="#carros"><span>Ver os carros</span></a></div>
+</div>
+<div class="lineup" role="img" aria-label="Saveiro Deboxe, Strada preta, Saveiro vermelha e Saveiro Cross branca, carros de som confirmados para o próximo evento">
+<figure class="car c1"><img src="img/saveiro-deboxe.webp" width="597" height="350" alt=""><img class="rf" src="img/saveiro-deboxe.webp" width="597" height="350" alt=""></figure>
+<figure class="car c2"><img src="img/strada-preta.webp" width="644" height="273" alt=""><img class="rf" src="img/strada-preta.webp" width="644" height="273" alt=""></figure>
+<figure class="car c3"><img src="img/saveiro-vermelha.webp" width="900" height="385" alt=""><img class="rf" src="img/saveiro-vermelha.webp" width="900" height="385" alt=""></figure>
+<figure class="car c4"><img src="img/saveiro-cross.webp" width="894" height="446" alt=""><img class="rf" src="img/saveiro-cross.webp" width="894" height="446" alt=""></figure>
+</div>
+</section>
+
+<style>
+.spons{border-block:1px solid var(--line);background:radial-gradient(34% 80% at 25% 50%,rgba(227,20,43,.24),transparent 70%),radial-gradient(34% 80% at 75% 50%,rgba(255,215,0,.12),transparent 70%),var(--bg2)}
+.spons .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:clamp(18px,6vw,96px);padding-block:clamp(26px,4vw,52px)}
+.spons img{width:100%;max-height:clamp(80px,14vw,180px);object-fit:contain}
+</style>
+<section class="spons" aria-label="Nexuz Audio Performance e Titan X Sound">
+<div class="wrap"><img src="img/nexuz.webp" width="1000" height="451" alt="Nexuz Audio Performance"><img src="img/titan-x.webp" width="1000" height="516" alt="Titan X Sound"></div>
+</section>
+
+<style>
+.evento .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{display:grid;grid-template-columns:minmax(0,9.6rem) minmax(0,1fr);align-items:center;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+@media(max-width:600px){.facts li{grid-template-columns:minmax(0,7.4rem) minmax(0,1fr)}}
+.facts li:last-child{border-bottom:1px solid var(--line)}
+.facts b{font:400 clamp(38px,4.6vw,56px)/1 Anton,Impact,sans-serif;font-weight:400;background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,#a8681a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.facts span{font:700 21px/1.25 BarlowC,sans-serif}
+@media(max-width:860px){.evento .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band evento" id="evento">
+<div class="wrap">
+<div>
+<h2 class="chrome" data-text="SOM 100% AUTOMOTIVO"><span>SOM 100% AUTOMOTIVO</span></h2>
+<p>No Projeto C.A, a sonorização é 100% automotiva: o som do evento sai dos carros de som, com caçambas e porta-malas lotados de alto-falantes, LED e muito grave.</p>
+<p>Quem organiza é a CA Produções. Novidades, line-up e avisos saem no Instagram <a href="https://www.instagram.com/ca_producoes.ltda/" target="_blank" rel="noopener">@ca_producoes.ltda</a>.</p>
+</div>
+<ul class="facts">
+<li><b>6</b><span>carros de som confirmados no próximo evento</span></li>
+<li><b>100%</b><span>do som sai dos carros</span></li>
+<li><b>No dia</b><span>a localização chega no grupo do evento</span></li>
+</ul>
+</div>
+</section>
+
+<style>
+.carros{background:linear-gradient(180deg,var(--bg),#130508 50%,var(--bg))}
+.garage{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.2vw,28px)}
+.garage figure{margin:0}
+.shot{position:relative;aspect-ratio:4/3;display:flex;align-items:flex-end;justify-content:center;padding:6% 6% 20%;border-radius:16px;overflow:hidden;background:radial-gradient(56% 46% at 50% 62%,var(--glow),transparent 72%),linear-gradient(180deg,#150709 0,#0b0405 72%,#241012 72.4%,#070304 100%)}
+.garage li:nth-child(odd){--glow:rgba(227,20,43,.45)}
+.garage li:nth-child(even){--glow:rgba(231,176,74,.34)}
+.shot .car{position:relative;width:var(--w,92%)}
+.garage figcaption{margin-top:12px;font:700 22px/1.2 BarlowC,sans-serif}
+.carros .sub{color:var(--mute);margin:-4px 0 24px}
+@media(max-width:860px){.garage{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.garage figcaption{font-size:19px}}
+</style>
+<section class="band carros" id="carros">
+<div class="wrap">
+<h2 class="chrome" data-text="CARROS CONFIRMADOS"><span>CARROS CONFIRMADOS</span></h2>
+<p class="sub">Os carros de som confirmados para o próximo evento do Projeto C.A.</p>
+<ul class="garage">
+<li style="--w:80%"><figure><div class="shot"><div class="car"><img src="img/saveiro-deboxe.webp" width="597" height="350" alt="Saveiro Deboxe branca com LED azul" loading="lazy"><img class="rf" src="img/saveiro-deboxe.webp" width="597" height="350" alt="" loading="lazy"></div></div><figcaption>Saveiro Deboxe</figcaption></figure></li>
+<li><figure><div class="shot"><div class="car"><img src="img/saveiro-vermelha.webp" width="900" height="385" alt="Saveiro vermelha" loading="lazy"><img class="rf" src="img/saveiro-vermelha.webp" width="900" height="385" alt="" loading="lazy"></div></div><figcaption>Saveiro vermelha</figcaption></figure></li>
+<li><figure><div class="shot"><div class="car"><img src="img/strada-preta.webp" width="644" height="273" alt="Strada preta" loading="lazy"><img class="rf" src="img/strada-preta.webp" width="644" height="273" alt="" loading="lazy"></div></div><figcaption>Strada preta</figcaption></figure></li>
+<li style="--w:86%"><figure><div class="shot"><div class="car"><img src="img/saveiro-cross.webp" width="894" height="446" alt="Saveiro Cross branca" loading="lazy"><img class="rf" src="img/saveiro-cross.webp" width="894" height="446" alt="" loading="lazy"></div></div><figcaption>Saveiro Cross branca</figcaption></figure></li>
+<li style="--w:68%"><figure><div class="shot"><div class="car"><img src="img/celta-vermelho.webp" width="546" height="384" alt="Celta vermelho" loading="lazy"><img class="rf" src="img/celta-vermelho.webp" width="546" height="384" alt="" loading="lazy"></div></div><figcaption>Celta vermelho</figcaption></figure></li>
+<li style="--w:76%"><figure><div class="shot"><div class="car"><img src="img/gol-branco.webp" width="682" height="432" alt="Gol branco" loading="lazy"><img class="rf" src="img/gol-branco.webp" width="682" height="432" alt="" loading="lazy"></div></div><figcaption>Gol branco</figcaption></figure></li>
+</ul>
+</div>
+</section>
+
+<style>
+.ingressos{background:radial-gradient(60% 70% at 85% 30%,rgba(227,20,43,.2),transparent 70%),var(--bg2);border-block:1px solid var(--line)}
+.ingressos .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.steps{list-style:none;margin:6px 0 28px;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center}
+.steps svg{width:46px;height:46px;padding:11px;border-radius:12px;background:rgba(231,176,74,.13);color:var(--gold2)}
+.ingressos .wa{margin:14px 0 0;color:var(--mute);font-size:15px}
+.ticket{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 28%;max-width:540px;width:100%;justify-self:center;border-radius:18px;background:linear-gradient(135deg,#2c0a10,#12060a 55%,#1f0b0b);box-shadow:inset 0 0 0 1.5px var(--gold),0 30px 60px rgba(0,0,0,.6),0 0 90px rgba(227,20,43,.28);transform:rotate(-3deg)}
+.ticket::before,.ticket::after{content:"";position:absolute;left:72%;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:var(--bg2);box-shadow:inset 0 0 0 1.5px var(--gold)}
+.ticket::before{top:-15px}.ticket::after{bottom:-15px}
+.ticket .main{padding:clamp(16px,3vw,30px)}
+.ticket .main img{width:min(100%,270px);margin:0 auto 6px}
+.ticket .row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:12px;font:700 15px/1.3 BarlowC,sans-serif;color:var(--mute)}
+.ticket .row b{display:block;color:var(--ink);font-size:20px}
+.ticket .stub{border-left:2px dashed rgba(231,176,74,.55);display:grid;place-items:center;padding:16px 8px}
+.ticket .stub span{writing-mode:vertical-rl;transform:rotate(180deg);font:400 clamp(20px,2.6vw,30px)/1 Anton,Impact,sans-serif;color:var(--gold2)}
+.loc{grid-column:1/-1;display:flex;align-items:center;gap:18px;padding:20px clamp(16px,3vw,28px);border-radius:16px;background:rgba(0,0,0,.38);box-shadow:inset 0 0 0 1px var(--line)}
+.loc svg{width:50px;height:50px;color:#ff4258;flex:none}
+.loc .chrome{font-size:clamp(25px,3.4vw,36px);margin:0 0 4px}
+.loc p{margin:0;color:var(--mute)}
+@media(max-width:860px){.ingressos .wrap{grid-template-columns:minmax(0,1fr)}.ticket{transform:rotate(-2deg)}}
+</style>
+<section class="band ingressos" id="ingressos">
+<div class="wrap">
+<div>
+<h2 class="chrome" data-text="GARANTA SEU INGRESSO!"><span>GARANTA SEU INGRESSO!</span></h2>
+<p>A venda do Projeto C.A é feita pelo WhatsApp: é só chamar, escolher o lote e garantir o seu.</p>
+<ul class="steps">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-linecap="round" stroke-width="2.6"/></svg><span>Toque em comprar e chame a gente no WhatsApp.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4z"/><path d="M15 6v12" stroke-dasharray="2 2.2"/></svg><span>Escolha o lote disponível e finalize a compra pela conversa.</span></li>
+</ul>
+<a class="btn" id="comprar" href="https://wa.me/5564992831348?text=Oi!%20Quero%20comprar%20meu%20ingresso%20pro%20Projeto%20C.A" target="_blank" rel="noopener"><span>Comprar pelo WhatsApp</span></a>
+<p class="wa">WhatsApp: (64) 99283-1348</p>
+</div>
+<div class="ticket" aria-hidden="true">
+<div class="main"><img src="img/projeto-ca.webp" width="900" height="760" alt="" loading="lazy"><div class="row"><div>Ingresso<b>Projeto C.A</b></div><div>Lote<b>Pelo WhatsApp</b></div></div></div>
+<div class="stub"><span>CA PRODUÇÕES</span></div>
+</div>
+<div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><div><h3 class="chrome" data-text="LOCALIZAÇÃO NO DIA"><span>LOCALIZAÇÃO NO DIA</span></h3><p>A localização é enviada no grupo do evento, no dia.</p></div></div>
+</div>
+</section>
+
+<style>
+.patro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.perks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.perks li{display:grid;grid-template-columns:50px minmax(0,1fr);gap:16px;align-items:center;padding:18px;border-radius:14px;background:linear-gradient(90deg,rgba(227,20,43,.16),rgba(227,20,43,0))}
+.perks svg{width:50px;height:50px;padding:12px;border-radius:12px;background:rgba(227,20,43,.22);color:#ff6474}
+.perks b{display:block;font:700 22px/1.2 BarlowC,sans-serif}
+.perks span{color:var(--mute)}
+@media(max-width:860px){.patro .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band patro" id="patrocinio">
+<div class="wrap">
+<div>
+<h2 class="chrome" data-text="SEJA UM PATROCINADOR"><span>SEJA UM PATROCINADOR</span></h2>
+<p>Coloque a sua marca no Projeto C.A e apareça pra quem vive o som automotivo.</p>
+<a class="btn ghost" href="https://ig.me/m/ca_producoes.ltda" target="_blank" rel="noopener"><span>Quero patrocinar</span></a>
+</div>
+<ul class="perks">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.8"/><path d="M21 16l-5-5-9 9"/></svg><div><b>Logo nos banners</b><span>Stories, contagem regressiva e flyer oficial do evento.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><div><b>Post no feed</b><span>Post de patrocinador oficial do Projeto C.A, em colaboração com o seu perfil.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg><div><b>Reels do evento</b><span>A sua marca nos vídeos com os carros de som.</span></div></li>
+</ul>
+</div>
+</section>
+
+<style>
+.foot{border-top:1px solid var(--line);background:#030102;padding-block:44px 30px;text-align:center}
+.foot img{width:130px;margin:0 auto 16px}
+.foot .chrome{font-size:clamp(18px,2.6vw,26px);margin:0 auto 16px}
+.foot p{margin:0 auto 6px;color:var(--mute);font-size:15px}
+</style>
+<footer class="foot">
+<div class="wrap">
+<img src="img/ca-producoes.webp" width="600" height="323" alt="CA Produções" loading="lazy">
+<p class="chrome" data-text="PROJETO C.A - SONORIZAÇÃO 100% AUTOMOTIVA"><span>PROJETO C.A - SONORIZAÇÃO 100% AUTOMOTIVA</span></p>
+<p>Instagram: <a href="https://www.instagram.com/ca_producoes.ltda/" target="_blank" rel="noopener">@ca_producoes.ltda</a></p>
+<p>© 2026 CA Produções</p>
+</div>
+</footer>
+
+</body>
+</html>
